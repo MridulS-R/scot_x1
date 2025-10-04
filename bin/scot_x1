@@ -1,0 +1,9 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "bundler/setup" rescue nil
+require "scot_x1"
+require "scot_x1/cli"
+
+ScotX1::CLI.start(ARGV)
+

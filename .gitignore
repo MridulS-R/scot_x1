@@ -1,0 +1,11 @@
+/.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/.scot_x1/
+/samples/
+Gemfile.lock
+.DS_Store
