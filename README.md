@@ -77,10 +77,14 @@ Generates a simple model `ModelArtifact`, initializer, and `ScotX1Loader` servic
 ## Development
 
 ```
+ruby -v   # must be >= 3.2
+gem install bundler -v 2.7.2
 bundle install
 bundle exec rake build
 bundle exec rspec
 ```
+
+If your system Ruby is older or Bundler mismatches, use a Ruby version manager (rbenv/rvm/asdf) to install Ruby 3.2+, then install bundler 2.7.2 and run the above commands.
 ## Adapter helpers
 
 - Print ONNX IO metadata for a model file:
